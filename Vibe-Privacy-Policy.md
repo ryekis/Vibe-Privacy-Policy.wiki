@@ -18,11 +18,11 @@ We may employ third-party companies and individuals due to the following reasons
 	•	To facilitate our Service;
 	•	To provide the Service on our behalf;
 	•	To perform Service-related services; or
-	•	****To assist us in analyzing how our Service is used.
+	•	To assist us in analyzing how our Service is used.
 
-We want to inform users of this Service that these third parties have access to your Personal Information. The reason is to perform the tasks assigned to them on our behalf. However, they are obligated not to disclose or use the information for any other purpose.
-****
-Changes to This Privacy Policy
+
+
+**Changes to This Privacy Policy**
 
 We may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. We will notify you of any changes by posting the new Privacy Policy on this page. These changes are effective immediately after they are posted on this page.
 
